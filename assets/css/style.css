@@ -1,0 +1,138 @@
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar */
+.navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 0.5px;
+}
+.nav-link {
+  transition: 0.3s;
+}
+.nav-link:hover {
+  color: #ffe082 !important;
+}
+
+/* Hero Section */
+.hero-section {
+  background: url('../images/hotel-bg.jpg') center center/cover no-repeat;
+  background-attachment: fixed;
+  position: relative;
+}
+.hero-section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Room Cards */
+.card {
+  border-radius: 10px;
+}
+.card img {
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Footer */
+footer {
+  font-size: 0.9rem;
+}
+footer .social-icons a {
+  transition: color 0.3s;
+}
+footer .social-icons a:hover {
+  color: #0d6efd;
+}
+/* General Styling */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background: url('../images/hotel-hero.jpg') center/cover no-repeat;
+  min-height: 70vh;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+}
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Cards */
+.card {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+/* General */
+body {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background: url('../images/hotel-hero.jpg') center/cover no-repeat;
+  min-height: 70vh;
+  position: relative;
+}
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.55);
+}
+.hero .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Search Section */
+.search-section {
+  margin-top: -50px;
+  position: relative;
+  z-index: 3;
+  border-radius: 12px;
+  background-color: #fff;
+}
+
+/* Cards */
+.card {
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: #0069d9;
+  border-color: #0062cc;
+}
+.btn-primary:hover {
+  background-color: #0056b3;
+}
